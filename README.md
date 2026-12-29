@@ -1,4 +1,4 @@
-# مرحباً، أنا سليم محمد محمد عطفان 👋
+# المهندس / سليم محمد عطفان 👋
 
 **Full-Stack Developer | Systems Analyst | MikroTik Network Engineer**
 
