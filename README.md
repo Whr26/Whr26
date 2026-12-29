@@ -37,8 +37,9 @@
 ### 📫 تواصل معي (Connect with me)
 - **الموقع:** صنعاء، اليمن
 - **البريد الإلكتروني:** `eng.saleem.it26@gmail.com`
-- **Whatsapp:** [966501576561]
-- **LinkedIn:** [حسابي على لينكدإن](https://linkedin.com/in/اسم_المستخدم)
+<!-- - **Whatsapp:** [966501576561] -->
+- **WhatsApp:** [966501576561](https://we.me/966501576561)
+<!-- - **LinkedIn:** [حسابي على لينكدإن](https://linkedin.com/in/اسم_المستخدم) -->
 
 
 <!---
